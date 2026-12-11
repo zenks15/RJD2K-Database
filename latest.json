@@ -1,12 +1,12 @@
 {
-  "bundle": "RJD2K_r5_8fc99b06d97981a9.zip",
+  "bundle": "RJD2K_r6_e6e70580bf077aa3.zip",
   "capture": {
     "date": "Dec 6, 2026",
     "version": 412
   },
-  "espn_as_of": "2026-12-10T08:51:39.483127+00:00",
-  "release": 5,
+  "espn_as_of": "2026-12-11T10:15:16.034159+00:00",
+  "release": 6,
   "schema": 1,
-  "sha256": "8fc99b06d97981a9a920b1bdd4c90671ff69f55e260bc87f2ccfa394c9c87d6c",
-  "size": 565644
+  "sha256": "e6e70580bf077aa398c80cd1e89422e1999c2090eaec2a388add2619626d8fd3",
+  "size": 562351
 }
